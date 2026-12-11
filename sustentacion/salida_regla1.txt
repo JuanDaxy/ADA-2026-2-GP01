@@ -1,0 +1,5 @@
+Nombre: Juan David Henao Jiménez
+Variante: Variante 3 - Backtracking con temperatura
+Regla: 1
+Configuración devuelta: {'rol': 0, 'estrategia': 2, 'formato': 3, 'estilo': 2, 'cierre': 6, 'temperatura': 0.0}
+Precisión (100 instancias): 0.1200 (12.0%)
